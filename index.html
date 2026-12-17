@@ -1,367 +1,167 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>NK DIGITAL LIBRARY</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N.K Digital Library</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #080e20;
-    color: white;
-}
-
-/* HEADER */
-
-header {
-    padding: 18px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #101a32;
-    border-bottom: 1px solid #c9a34b;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.logo {
-    color: #e8bd61;
-    font-size: 23px;
-    font-weight: bold;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #e8bd61;
-}
-
-.login-btn {
-    background: #d5ad55;
-    color: #101526;
-    padding: 10px 17px;
-    border-radius: 5px;
-    font-weight: bold;
-}
-
-/* HERO */
-
-.hero {
-    text-align: center;
-    padding: 100px 20px;
-    background: linear-gradient(135deg,#152344,#080e20);
-}
-
-.hero h1 {
-    color: #e8bd61;
-    font-size: 43px;
-    margin-bottom: 18px;
-}
-
-.hero p {
-    color: #d1d5df;
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-.btn {
-    display: inline-block;
-    background: #d5ad55;
-    color: #101526;
-    padding: 13px 27px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-/* BOOK SECTION */
-
-.section {
-    padding: 65px 7%;
-    text-align: center;
-}
-
-.section h2 {
-    color: #e8bd61;
-    font-size: 29px;
-    margin-bottom: 15px;
-}
-
-.subtitle {
-    color: #b8c0d0;
-    margin-bottom: 30px;
-}
-
-/* SEARCH */
-
-.search-box {
-    max-width: 600px;
-    margin: 0 auto 40px;
-    display: flex;
-    gap: 10px;
-}
-
-.search-box input {
-    width: 100%;
-    padding: 15px;
-    border-radius: 7px;
-    border: 1px solid #c9a34b;
-    background: #14213d;
-    color: white;
-    outline: none;
-    font-size: 15px;
-}
-
-.search-box input::placeholder {
-    color: #aab3c4;
-}
-
-/* BOOK GRID */
-
-.books {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
-    gap: 22px;
-}
-
-.card {
-    background: #14213d;
-    padding: 25px 18px;
-    border: 1px solid #8e7138;
-    border-radius: 12px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    border-color: #e8bd61;
-}
-
-.card h3 {
-    color: #e8bd61;
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: #cbd2df;
-    font-size: 14px;
-}
-
-/* EMPTY STATE */
-
-.empty {
-    padding: 40px 15px;
-    background: #14213d;
-    border: 1px dashed #8e7138;
-    border-radius: 12px;
-    color: #cbd2df;
-}
-
-.empty h3 {
-    color: #e8bd61;
-    margin-bottom: 12px;
-}
-
-/* ABOUT */
-
-.about {
-    background: #101a32;
-}
-
-.about p {
-    color: #cbd2df;
-    line-height: 1.8;
-    margin-top: 12px;
-}
-
-/* FOOTER */
-
-footer {
-    text-align: center;
-    padding: 30px 15px;
-    background: #080e20;
-    color: #cbd2df;
-    border-top: 1px solid #c9a34b;
-    line-height: 1.8;
-}
-
-footer span {
-    color: #e8bd61;
-}
-
-/* MOBILE */
-
-@media(max-width:650px) {
-
-    header {
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    nav {
-        gap: 14px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav a {
-        font-size: 13px;
-    }
-
-    .hero {
-        padding: 75px 15px;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-    .hero p {
-        font-size: 15px;
-    }
-
-    .section {
-        padding: 50px 5%;
-    }
-
-    .search-box {
-        flex-direction: column;
-    }
-}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f9fd;color:#0f1b4d;font-family:"Poppins",system-ui,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e3e8f3}
+.bar{max-width:1100px;margin:auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.5rem;color:#1659d6}
+.brand small{display:block;font-size:.7rem;color:#16a34a;margin-top:-6px}
+.logo{width:42px;height:42px;border-radius:50%;border:3px solid #1659d6;border-right-color:#f97316;border-bottom-color:#16a34a;display:grid;place-items:center;font-size:1.1rem}
+nav{display:flex;gap:6px}
+nav a{padding:6px 12px;font-weight:600;border-bottom:3px solid transparent}
+nav a.on{color:#1659d6;border-color:#f97316}
+main{max-width:1100px;margin:auto;padding:0 18px 40px}
+.page{display:none}.page.on{display:block}
+.hero{text-align:center;padding:34px 0 8px}
+.badge{width:170px;height:170px;margin:0 auto 18px;border-radius:50%;border:8px solid #1659d6;border-right-color:#f97316;border-bottom-color:#16a34a;display:grid;place-items:center;background:#fff;box-shadow:0 6px 24px rgba(22,89,214,.10)}
+.badge b{font-size:2.6rem;line-height:1}
+.badge i{font-style:normal;font-size:.7rem;letter-spacing:.35em;color:#1659d6;font-weight:700}
+.tag{display:inline-block;padding:12px 28px;border-radius:40px;background:#fff;box-shadow:0 6px 24px rgba(22,89,214,.10);border:1px solid #e3e8f3;font-weight:700;font-size:clamp(1.05rem,3.6vw,1.6rem)}
+.tag .o{color:#f97316}.tag .g{color:#16a34a}
+.sub{color:#5b6786;margin:10px auto 0;max-width:560px;text-align:center}
+h2.t{font-size:clamp(1.7rem,5vw,2.4rem);text-align:center;margin:34px 0 4px}
+h2.t span{color:#f97316}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:20px}
+.cat{display:flex;align-items:center;gap:14px;padding:16px;background:#fff;border-radius:14px;border:1px solid #e3e8f3;border-left:5px solid var(--c);text-align:left;width:100%;color:inherit}
+.ic{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;background:var(--c)}
+.cat h3{margin:0;font-size:1.1rem}.cat p{margin:0;color:#5b6786;font-size:.88rem}
+.go{margin-left:auto;width:32px;height:32px;border-radius:50%;border:1px solid #e3e8f3;display:grid;place-items:center;color:#1659d6}
+.cta{display:flex;justify-content:center;margin:30px 0 20px}
+.btn{display:inline-flex;padding:13px 30px;border-radius:40px;border:0;background:#1659d6;color:#fff;font-weight:700;font-size:1.05rem}
+.perks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;color:#5b6786;font-size:.9rem;text-align:center}
+.perks b{display:block;color:#0f1b4d}
+.about{background:#fff;border:1px solid #e3e8f3;border-radius:16px;padding:24px;margin-top:30px;text-align:center}
+.crumb{margin:20px 0 14px;font-size:.9rem;color:#5b6786}.crumb a{color:#1659d6}
+.head{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-end;margin-bottom:18px}
+.head h1{margin:0;font-size:clamp(1.9rem,6vw,2.8rem)}.head h1 span{color:#1659d6}
+.head p{margin:4px 0 0;color:#5b6786}
+.search{display:flex;gap:8px;padding:10px 14px;border:1px solid #e3e8f3;border-radius:12px;background:#fff;min-width:min(100%,280px)}
+.search input{border:0;outline:0;font:inherit;width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{padding:6px 14px;border-radius:20px;border:1px solid #e3e8f3;background:#fff;font-size:.88rem}
+.chip.on{background:#1659d6;color:#fff;border-color:#1659d6}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.book{display:flex;gap:16px;padding:18px;border-radius:18px;border:1px solid #e3e8f3;background:#fff;box-shadow:0 6px 24px rgba(22,89,214,.10)}
+.cover{flex:none;width:130px;height:180px;border-radius:4px 10px 10px 4px;background:var(--g);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:10px;border-left:12px solid var(--c);font-family:Georgia,serif;font-style:italic;font-size:1.25rem;line-height:1.15}
+.cover small{font-size:.62rem;margin-top:8px}
+.info{flex:1;min-width:0;display:flex;flex-direction:column}
+.pill{align-self:flex-start;font-size:.7rem;font-weight:700;color:#fff;background:var(--c);padding:2px 10px;border-radius:6px}
+.info h3{margin:6px 0 2px;font-size:1.3rem}
+.rate{font-size:.85rem;color:#5b6786}.rate s{color:#f5a623;text-decoration:none}
+.info p{margin:6px 0;color:#5b6786;font-size:.88rem}
+.price{font-weight:800;font-size:1.2rem;margin-top:8px}
+.price s{color:#5b6786;font-weight:400;font-size:.85rem;margin:0 6px}
+.price em{font-style:normal;font-size:.72rem;background:#e8f0ff;color:#1659d6;padding:2px 8px;border-radius:6px}
+.acts{display:grid;gap:8px;margin-top:auto;padding-top:10px}
+.acts button{padding:9px;border-radius:10px;font-weight:600;border:1px solid #e3e8f3;background:#fff}
+.acts .pv{background:var(--c);border-color:var(--c);color:#fff}
+footer{text-align:center;color:#5b6786;font-size:.85rem;padding:22px;border-top:1px solid #e3e8f3;background:#fff}
+dialog{border:0;border-radius:18px;padding:24px;max-width:min(420px,92vw)}
+dialog::backdrop{background:rgba(5,10,30,.55)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0f1b4d;color:#fff;padding:10px 18px;border-radius:30px;font-size:.9rem;opacity:0;pointer-events:none;z-index:40}
+.toast.on{opacity:1}
+@media(max-width:520px){.book{flex-direction:column;align-items:center}.info{width:100%}.brand{font-size:1.25rem}nav a{padding:6px 8px;font-size:.85rem}}
 </style>
 </head>
-
 <body>
+<header><div class="bar">
+<a class="brand" href="#home"><span class="logo">🎓</span><span>N.K<small>Digital Library</small></span></a>
+<nav><a href="#home" data-nav="home">Home</a><a href="#books" data-nav="books">Books</a></nav>
+</div></header>
 
-<!-- HEADER -->
-
-<header>
-
-    <div class="logo">NK DIGITAL LIBRARY</div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#books">Books</a>
-        <a href="#about">About</a>
-        <a href="#login" class="login-btn">Login</a>
-    </nav>
-
-</header>
-
-<!-- HERO -->
-
-<section class="hero" id="home">
-
-    <h1>Welcome to NK DIGITAL LIBRARY</h1>
-
-    <p>Your World of Knowledge</p>
-
-    <a href="#books" class="btn">Explore Library</a>
-
+<main>
+<section class="page" id="p-home">
+<div class="hero">
+<div class="badge"><div><b>N<span style="color:#f97316">.</span>K</b><br><i>DIGITAL</i><br><i style="color:#16a34a">LIBRARY</i></div></div>
+<div class="tag">“ Padhai <span class="o">Sabke Liye,</span> <span class="g">Kabhi Bhi Kahin Bhi</span></div>
+<p class="sub">Your Gateway to Knowledge — Books, Notes & Study Material for Every Profession</p>
+</div>
+<h2 class="t">All <span>Categories</span></h2>
+<p class="sub">Choose your profession to explore books, notes and resources tailored for you</p>
+<div class="cats" id="cats"></div>
+<div class="cta"><a class="btn" href="#books">Browse Books →</a></div>
+<div class="perks">
+<div><b>Free Access</b>For All Readers</div>
+<div><b>Trusted Resources</b>Quality E-Books & Notes</div>
+<div><b>Learn Anytime</b>Access From Anywhere</div>
+</div>
+<div class="about">
+<h2 class="t" style="margin-top:0">About <span>N.K Digital Library</span></h2>
+<p class="sub">N.K Digital Library ek free online library hai jahan har profession ke liye books, notes aur study material milta hai — students se lekar entrepreneurs tak. Hamara maqsad: padhai sabke liye, kabhi bhi, kahin bhi.</p>
+<div class="cta"><a class="btn" href="#books">Browse books →</a></div>
+</div>
 </section>
 
-<!-- BOOKS -->
-
-<section class="section" id="books">
-
-    <h2>Explore Our Library</h2>
-
-    <p class="subtitle">
-        Discover knowledge through our digital collection.
-    </p>
-
-    <!-- SEARCH -->
-
-    <div class="search-box">
-
-        <input
-            type="search"
-            id="searchInput"
-            placeholder="Search your favourite books..."
-        >
-
-    </div>
-
-    <!-- BOOK LIST -->
-
-    <div class="books" id="bookList">
-
-        <div class="empty">
-            <h3>Books Coming Soon</h3>
-            <p>
-                Our digital library is being prepared.
-                New books will appear here soon.
-            </p>
-        </div>
-
-    </div>
-
+<section class="page" id="p-books">
+<div class="crumb"><a href="#home">Home</a> / <span>Books</span></div>
+<div class="head">
+<div><h1>Featured <span>Books</span></h1><p>Explore our handpicked collection — discover stories, covers and categories curated for you.</p></div>
+<label class="search">🔍<input id="q" type="search" placeholder="Search books…"></label>
+</div>
+<div class="chips" id="chips"></div>
+<div class="books" id="books"></div>
 </section>
+</main>
 
-<!-- ABOUT -->
+<footer>© 2026 N.K Digital Library | Read. Learn. Grow.</footer>
 
-<section class="section about" id="about">
+<dialog id="dlg"><h3 id="dT"></h3><p id="dP"></p><button class="btn" id="dX" style="padding:9px 24px">Close</button></dialog>
+<div class="toast" id="toast"></div>
 
-    <h2>About Us</h2>
+<script>
+var CATS=[
+["Students","School, College & Competitive Exams","🎓","#1659d6"],
+["Startups and Entrepreneur Story","Startup Stories, Business Ideas & Success Journeys","🚀","#f97316"],
+["Game","Games, Gaming Books & Strategies","🎮","#16a34a"],
+["Gym","Fitness, Workout & Bodybuilding Guides","🏋️","#6d3bd2"],
+["General Knowledge","GK Books, Facts & Current Affairs","💡","#e5384f"],
+["Business & Commerce","Business, Finance & Management Books","💼","#0f9d8a"],
+["Travelling Story","Travel Experiences, Guides & Adventures","🧳","#1659d6"],
+["Untold Story","Hidden Stories, Real Incidents & Mysteries","📖","#16a34a"]];
 
-    <p>
-        NK DIGITAL LIBRARY is a platform dedicated
-        to knowledge, education and learning.
-    </p>
-
-    <p>
-        Managed by NK CREATIVE STUDIO.
-    </p>
-
-</section>
-
-<!-- LOGIN PLACEHOLDER -->
-
-<section class="section" id="login">
-
-    <h2>Member Login</h2>
-
-    <p class="subtitle">
-        Google Sign-In facility will be connected
-        in the next development phase.
-    </p>
-
-</section>
-
-<!-- FOOTER -->
-
-<footer>
-
-    <p>© 2026 <span>NK DIGITAL LIBRARY</span></p>
-
-    <p>Your World of Knowledge</p>
-
-    <p>Managed by NK CREATIVE STUDIO</p>
-
-</footer>
-
+// 👇 YAHAN APNI BOOK BADLO
+// n = Book ka naam, cat = upar wali category, p = price (0 = FREE), link = Payhip / Drive ka link
+var BOOKS=[
+{n:"Book Name",sub:"Bestseller",cat:"Students",t:"BESTSELLER",r:4.7,rv:198,d:"An inspiring read with a beautiful cover photo and engaging content for all readers.",p:0,o:99,c:"#1659d6",g:"linear-gradient(160deg,#2b6fb3,#e8943a)",link:""},
+{n:"Book Name",sub:"A Journey Through Pages",cat:"Untold Story",t:"NEW ARRIVAL",r:4.6,rv:88,d:"A fresh and colourful story waiting to be discovered on your bookshelf.",p:0,o:149,c:"#6d3bd2",g:"linear-gradient(160deg,#5b2aa8,#c05ac0)",link:""},
+{n:"Book Name",sub:"A Calm Coastal Tale",cat:"Travelling Story",t:"STAFF PICK",r:4.7,rv:98,d:"A soothing journey by the sea, perfect for slow evenings and quiet moments.",p:0,o:199,c:"#16a34a",g:"linear-gradient(160deg,#1f8a70,#74c0a8)",link:""},
+{n:"Book Name",sub:"Beyond the Stars",cat:"General Knowledge",t:"TRENDING",r:4.9,rv:142,d:"An adventurous tale of dreams, discovery and the magic beyond the stars.",p:0,o:99,c:"#f97316",g:"linear-gradient(160deg,#1b2455,#e2733a)",link:""},
+{n:"Book Name",sub:"Blooms of Spring",cat:"Startups and Entrepreneur Story",t:"EDITOR'S CHOICE",r:4.5,rv:78,d:"A gentle and heartfelt story blooming with love, hope and new beginnings.",p:0,o:149,c:"#e5384f",g:"linear-gradient(160deg,#f1a1b5,#e5384f)",link:""},
+{n:"Book Name",sub:"Into the Wild",cat:"Game",t:"NEW ARRIVAL",r:4.6,rv:88,d:"Explore untamed forests and hidden paths in this thrilling wilderness adventure.",p:0,o:129,c:"#6d3bd2",g:"linear-gradient(160deg,#3b2a8f,#8b7be0)",link:""}
+];
+var $=function(s){return document.querySelector(s)};
+var state={cat:"All",q:""};
+function stars(r){var s="";for(var i=1;i<=5;i++)s+=r>=i-.25?"★":"☆";return s}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove("on")},2200)}
+function renderCats(){
+$("#cats").innerHTML=CATS.map(function(c,i){return '<button class="cat" style="--c:'+c[3]+'" data-i="'+i+'"><span class="ic">'+c[2]+'</span><span><h3>'+c[0]+'</h3><p>'+c[1]+'</p></span><span class="go">›</span></button>'}).join("");
+$("#cats").onclick=function(e){var b=e.target.closest(".cat");if(!b)return;state.cat=CATS[b.dataset.i][0];location.hash="#books"}}
+function renderChips(){
+var names=["All"].concat(CATS.map(function(c){return c[0]}));
+$("#chips").innerHTML=names.map(function(n){return '<button class="chip'+(n===state.cat?' on':'')+'" data-c="'+n+'">'+n+'</button>'}).join("");
+$("#chips").onclick=function(e){var b=e.target.closest(".chip");if(!b)return;state.cat=b.dataset.c;renderBooks()}}
+function renderBooks(){
+renderChips();
+var q=state.q.toLowerCase();
+var list=BOOKS.filter(function(b){return (state.cat==="All"||b.cat===state.cat)&&(b.n+" "+b.sub+" "+b.d).toLowerCase().indexOf(q)>-1});
+$("#books").innerHTML=list.length?list.map(function(b){var i=BOOKS.indexOf(b);var priceHtml=b.p===0?'<div class="price">FREE <s>₹'+b.o+'</s> <em>100% OFF</em></div>':'<div class="price">₹'+b.p+' <s>₹'+b.o+'</s></div>';var btnText=b.p===0?'⬇ Free Download':'🛒 Buy Now - ₹'+b.p;return '<article class="book" style="--c:'+b.c+';--g:'+b.g+'"><div class="cover">'+b.n+'<small>'+b.sub+'</small></div><div class="info"><span class="pill">'+b.t+'</span><h3>'+b.n+'</h3><div class="rate"><s>'+stars(b.r)+'</s> <b>'+b.r+'</b> ('+b.rv+' reviews)</div><p>'+b.d+'</p>'+priceHtml+'<div class="acts"><button class="pv" data-a="pv" data-i="'+i+'">👁 Preview</button><button data-a="dl" data-i="'+i+'">'+btnText+'</button></div></div></article>'}).join(""):'<p style="text-align:center;color:#5b6786;padding:40px 0">Is category mein abhi koi book nahi mili.</p>'}
+$("#books").onclick=function(e){var b=e.target.closest("button[data-a]");if(!b)return;var k=BOOKS[b.dataset.i];if(b.dataset.a==="pv"){$("#dT").textContent=k.n+" — "+k.sub;$("#dP").textContent=k.d+" (Category: "+k.cat+")";$("#dlg").showModal()}else if(k.link){window.open(k.link,"_blank")}else{toast("Download link abhi add nahi hua - BOOKS me link daalo")}};
+$("#dX").onclick=function(){$("#dlg").close()};
+$("#q").oninput=function(e){state.q=e.target.value;renderBooks()};
+function route(){
+var h=(location.hash||"#home").slice(1);if(["home","books"].indexOf(h)<0)h="home";
+document.querySelectorAll(".page").forEach(function(p){p.classList.toggle("on",p.id==="p-"+h)});
+document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.nav===h)});
+if(h==="books")renderBooks();window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);
+renderCats();route();
+</script>
 </body>
 </html>
